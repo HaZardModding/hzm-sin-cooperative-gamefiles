@@ -418,7 +418,7 @@ subway_alt:
 	//move so they are no longer on the level where players can accidently run into them
 	$start1 origin "-1165 2257 1000" //move info player start spawnlocation out of the way
 	$start3 origin "-1283 2257 1000" //move info player start spawnlocation out of the way
-	$start3  angels "0 1 0"
+	$start3 angles "0 1 0"
 	level.infoPlayerStartOrigin1 string "-1165 2257 1000" //bsp: "-1224 1464 736" //$start1
 	level.infoPlayerStartPushDirection1 string "270"
 	level.infoPlayerStartOrigin2 string "-1283 2257 1000" //bsp: "-3616 2384 1008" //$start3
