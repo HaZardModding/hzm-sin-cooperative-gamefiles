@@ -15,6 +15,9 @@ waitforplayercinematic
 skipthread skiplevel_thread
 setdialogscript dialog/dialog_subwaycinema.scr
 
+// Mark as using new missioncon - Patch 1.3
+thread global/universal_script.scr::NewMisConSetup
+
 waitforplayer
 thread cinematic_initialize_thread
 local.waitforthread = parm.previousthread
